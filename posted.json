@@ -1,0 +1,19 @@
+{
+  "videos": [
+    {
+      "date": "2026-12-16",
+      "file": "robot-2026-12-16.mp4",
+      "buffer_post_id": "6b21e03712bc60aa18c15e00"
+    },
+    {
+      "date": "2026-12-16",
+      "file": "robot-2026-12-17.mp4",
+      "buffer_post_id": "6b22fe18005983dca76d3bfe"
+    },
+    {
+      "date": "2026-12-17",
+      "file": "robot-2026-12-18.mp4",
+      "buffer_post_id": "6b245e639ad967ec1ed34e4a"
+    }
+  ]
+}
